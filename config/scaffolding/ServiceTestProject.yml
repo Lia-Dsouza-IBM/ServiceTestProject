@@ -17,6 +17,11 @@ packages:
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: Lia-Dsouza-IBM
   gitBranch: main
+- name: TPP12
+  gitServerName: Lia
+  gitUrl: https://github.com/Lia-Dsouza-IBM
+  gitUsername: Lia-Dsouza-IBM
+  gitBranch: main
 services:
 - serviceName: project.servicetest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:Database_1
   packages:
