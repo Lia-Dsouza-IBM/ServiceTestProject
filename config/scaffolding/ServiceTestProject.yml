@@ -32,6 +32,14 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.1415
+- serviceName: project.servicetest.integrations:sftpTest
+  packages:
+  - name: ServiceTestProject
+    version: "1.0"
+- serviceName: pub.client.sftp:ls
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1415
 - serviceName: project.servicetest.integrations:smtpTest
   packages:
   - name: ServiceTestProject
