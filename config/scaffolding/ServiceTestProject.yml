@@ -7,3 +7,8 @@ packages:
   gitUrl: https://github.com/Lia-Dsouza-IBM
   gitUsername: Lia-Dsouza-IBM
   gitBranch: main
+services:
+- serviceName: project.servicetest.ftp.connections:test
+  packages:
+  - name: ServiceTestProject
+    version: "1.0"
