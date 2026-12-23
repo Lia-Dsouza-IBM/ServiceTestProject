@@ -40,6 +40,10 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.1415
+- serviceName: project.servicetest.sftp.connections:test
+  packages:
+  - name: ServiceTestProject
+    version: "1.0"
 - serviceName: project.servicetest.smtp.connections:test
   packages:
   - name: ServiceTestProject
