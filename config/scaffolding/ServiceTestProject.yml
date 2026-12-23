@@ -7,6 +7,10 @@ packages:
   gitUrl: https://github.com/Lia-Dsouza-IBM
   gitUsername: Lia-Dsouza-IBM
   gitBranch: main
+- name: WmJDBCAdapter
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: licensed
+  wpmVersion: latest
 services:
 - serviceName: project.servicetest.ftp.connections:test
   packages:
