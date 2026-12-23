@@ -12,3 +12,11 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+- serviceName: project.servicetest.integrations:ftpTest
+  packages:
+  - name: ServiceTestProject
+    version: "1.0"
+- serviceName: pub.client.ftp:ls
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1415
