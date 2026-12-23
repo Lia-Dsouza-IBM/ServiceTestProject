@@ -1,0 +1,7 @@
+version: "1.0"
+projectName: ServiceTestProject
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: ServiceTestProject.project.servicetest.jms.connections:test
+    type: connection
