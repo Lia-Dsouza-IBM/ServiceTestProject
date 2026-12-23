@@ -12,6 +12,11 @@ packages:
   wpmServer: https://packages.webmethods.io
   wpmRegistry: licensed
   wpmVersion: latest
+- name: TPP11
+  gitServerName: Lia
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: Lia-Dsouza-IBM
+  gitBranch: main
 services:
 - serviceName: project.servicetest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:Database_1
   packages:
