@@ -5,6 +5,12 @@
   <value name="node_subtype">sftpAccount</value>
   <value name="node_nsName">project.servicetest.sftp.connections:test</value>
   <value name="node_pkg">ServiceTestProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Lia.Dsouza1@ibm.com</value>
+    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
+    <value name="createdDate">2026-12-23T06:12:03.756763352Z</value>
+    <value name="lastModifiedDate">2026-12-23T09:53:00.705068793Z</value>
+  </record>
   <value name="is_public">false</value>
   <record name="accountDetails" javaclass="com.wm.util.Values">
     <null name="agentGroup"/>
@@ -13,7 +19,7 @@
     <value name="compression">none</value>
     <value name="compressionLevel">6</value>
     <value name="connectionName">test</value>
-    <value name="connectionTimeout">0</value>
+    <value name="connectionTimeout">20</value>
     <value name="connectionType">sagcloud</value>
     <value name="connectorID">sftpconnector</value>
     <value name="connectorType">sftp</value>
@@ -33,10 +39,5 @@
     <value name="userName">demo</value>
   </record>
   <value name="assetId">ServiceTestProject.project.servicetest.sftp.connections:test</value>
-  <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">Lia.Dsouza1@ibm.com</value>
-    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
-    <value name="createdDate">2026-12-23T06:12:03.756763352Z</value>
-    <value name="lastModifiedDate">2026-12-23T06:12:03.756763352Z</value>
-  </record>
+  <value name="updateRSD">true</value>
 </Values>
