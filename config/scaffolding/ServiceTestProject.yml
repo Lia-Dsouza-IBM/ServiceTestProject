@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: ServiceTestProject
+  gitServerName: Lia
+  gitUrl: https://github.com/Lia-Dsouza-IBM
+  gitUsername: Lia-Dsouza-IBM
+  gitBranch: main
