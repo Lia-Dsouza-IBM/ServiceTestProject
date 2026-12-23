@@ -8,22 +8,43 @@ packages:
   gitUsername: Lia-Dsouza-IBM
   gitBranch: main
 - name: WmJDBCAdapter
+  version: 10.3.0.0.34
   wpmServer: https://packages.webmethods.io
   wpmRegistry: licensed
   wpmVersion: latest
 services:
+- serviceName: project.servicetest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:Database_1
+  packages:
+  - name: ServiceTestProject
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: project.servicetest.ftp.connections:test
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: project.servicetest.http.connections:test
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: project.servicetest.integrations:ftpTest
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: pub.client.ftp:ls
   packages:
   - name: WmPublic
@@ -32,6 +53,10 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: pub.client:http
   packages:
   - name: WmPublic
@@ -40,6 +65,10 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: pub.security:encrypt
   packages:
   - name: WmPublic
@@ -52,6 +81,10 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: pub.client.sftp:ls
   packages:
   - name: WmPublic
@@ -60,6 +93,10 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: pub.client:smtp
   packages:
   - name: WmPublic
@@ -68,11 +105,23 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: project.servicetest.sftp.connections:test
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
 - serviceName: project.servicetest.smtp.connections:test
   packages:
   - name: ServiceTestProject
     version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
