@@ -25,18 +25,6 @@ packages:
   gitUsername: Lia-Dsouza-IBM
   gitBranch: main
 services:
-- serviceName: project.servicetest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:Database_1
-  packages:
-  - name: ServiceTestProject
-    version: "1.0"
-  - name: TPP12
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
 - serviceName: project.servicetest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:test
   packages:
   - name: ServiceTestProject
@@ -49,19 +37,7 @@ services:
     version: 10.3.0.0.34
     wpmServer: https://packages.webmethods.io
     wpmRegistry: licensed
-- serviceName: project.servicetest.ftp.connections:test
-  packages:
-  - name: ServiceTestProject
-    version: "1.0"
-  - name: TPP12
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
-- serviceName: project.servicetest.http.connections:test
+- serviceName: project.servicetest.integrations:debug
   packages:
   - name: ServiceTestProject
     version: "1.0"
@@ -221,51 +197,3 @@ services:
   packages:
   - name: TPP12
     version: "1.0"
-- serviceName: project.servicetest.jms.connections:test
-  packages:
-  - name: ServiceTestProject
-    version: "1.0"
-  - name: TPP12
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
-- serviceName: project.servicetest.pgp.connections:test
-  packages:
-  - name: ServiceTestProject
-    version: "1.0"
-  - name: TPP12
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
-- serviceName: project.servicetest.sftp.connections:test
-  packages:
-  - name: ServiceTestProject
-    version: "1.0"
-  - name: TPP12
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
-- serviceName: project.servicetest.smtp.connections:test
-  packages:
-  - name: ServiceTestProject
-    version: "1.0"
-  - name: TPP12
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmJDBCAdapter
-    version: 10.3.0.0.34
-    wpmServer: https://packages.webmethods.io
-    wpmRegistry: licensed
