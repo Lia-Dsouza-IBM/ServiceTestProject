@@ -7,3 +7,5 @@ runtimes:
     type: connection
   - name: ServiceTestProject.project.servicetest.jms.triggers:testTrigger
     type: trigger
+  - name: ServiceTestProject.project.servicetest.ftp.connections:test
+    type: connection
