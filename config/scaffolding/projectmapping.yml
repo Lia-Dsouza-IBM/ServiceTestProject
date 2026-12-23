@@ -5,3 +5,5 @@ runtimes:
   assets:
   - name: ServiceTestProject.project.servicetest.jms.connections:test
     type: connection
+  - name: ServiceTestProject.project.servicetest.jms.triggers:testTrigger
+    type: trigger
