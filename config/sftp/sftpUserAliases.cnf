@@ -10,7 +10,7 @@
         <value name="sftpServerAlias">project_servicetest_sftp_connections_test</value>
         <value name="password">wm.is.admin.sftpclient.password.ServiceTestProject.project_servicetest_sftp_connections_test</value>
         <value name="maximumRetries">6</value>
-        <value name="connectionTimeout">20</value>
+        <value name="connectionTimeout">200</value>
         <value name="sessionTimeout">30</value>
         <value name="compression">none</value>
         <value name="compressionLevel">6</value>
