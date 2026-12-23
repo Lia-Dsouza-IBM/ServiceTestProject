@@ -8,7 +8,7 @@
   <value name="is_public">false</value>
   <value name="assetId">ServiceTestProject.project.servicetest.jms.connections:test</value>
   <value name="connectionName">test</value>
-  <value name="description">tes acc</value>
+  <value name="description">tes acc 1</value>
   <value name="transactionType">0</value>
   <value name="clientID"></value>
   <value name="providerURL">nsp://9.30.68.237:9000/</value>
@@ -49,20 +49,20 @@
   <value name="handle">wm.is.admin.jmsConnectionAlias.project.servicetest.jms.connections:test</value>
   <value name="jndi_handle">jndi_project.servicetest.jms.connections:test_jndi_credsHandle</value>
   <value name="classLoader">INTEGRATION_SERVER</value>
-  <value name="enabled">false</value>
+  <value name="enabled">true</value>
   <value name="systemGenerated">false</value>
-  <value name="providerName">(Not Connected)</value>
-  <value name="connected">false</value>
-  <value name="messageCount">-1</value>
-  <value name="hasTriggers">false</value>
+  <value name="providerName">Universal Messaging</value>
+  <value name="connected">true</value>
+  <value name="messageCount">0</value>
+  <value name="hasTriggers">true</value>
   <value name="isBroker">false</value>
-  <value name="isNirvana">false</value>
+  <value name="isNirvana">true</value>
   <value name="associationType">2</value>
   <value name="packageName">ServiceTestProject</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="createdBy">Lia.Dsouza1@ibm.com</value>
-    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
     <value name="createdDate">2026-12-23T06:57:53.305088475Z</value>
-    <value name="lastModifiedDate">2026-12-23T06:57:53.305088475Z</value>
+    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-23T09:53:19.432672113Z</value>
   </record>
 </Values>
