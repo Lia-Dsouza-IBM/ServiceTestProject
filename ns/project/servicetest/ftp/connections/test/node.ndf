@@ -5,6 +5,12 @@
   <value name="node_subtype">ftpAccount</value>
   <value name="node_nsName">project.servicetest.ftp.connections:test</value>
   <value name="node_pkg">ServiceTestProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Lia.Dsouza1@ibm.com</value>
+    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
+    <value name="createdDate">2026-12-23T06:07:43.188624389Z</value>
+    <value name="lastModifiedDate">2026-12-23T09:50:40.969679425Z</value>
+  </record>
   <value name="is_public">false</value>
   <record name="accountDetails" javaclass="com.wm.util.Values">
     <null name="agentGroup"/>
@@ -13,7 +19,7 @@
     <value name="connectionType">sagcloud</value>
     <value name="connectorID">ftpconnector</value>
     <value name="connectorType">ftp</value>
-    <value name="description"></value>
+    <value name="description">test acc</value>
     <null name="instanceId"/>
     <value name="keyAlias"></value>
     <value name="keystoreAlias"></value>
@@ -27,12 +33,8 @@
     <null name="updateAsset"/>
     <value name="username">demo</value>
     <value name="passwordhandle">wm.is.admin.project.servicetest.ftp.connections:test</value>
+    <value name="packageName">ServiceTestProject</value>
   </record>
   <value name="assetId">ServiceTestProject.project.servicetest.ftp.connections:test</value>
-  <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">Lia.Dsouza1@ibm.com</value>
-    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
-    <value name="createdDate">2026-12-23T06:07:43.188624389Z</value>
-    <value name="lastModifiedDate">2026-12-23T06:07:43.188624389Z</value>
-  </record>
+  <value name="updateRSD">true</value>
 </Values>
