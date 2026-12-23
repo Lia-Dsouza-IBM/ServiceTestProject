@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">smtp</value>
+  <value name="node_nsName">project.servicetest.smtp.connections:test</value>
+  <value name="node_pkg">ServiceTestProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">ServiceTestProject.project.servicetest.smtp.connections:test</value>
+  <value name="connectionName">test</value>
+  <value name="description"></value>
+  <value name="mailhost">smtp.gmail.com</value>
+  <value name="mailhostPort">465</value>
+  <value name="from">esbtest2dada@gmail.com</value>
+  <value name="authType">basic</value>
+  <value name="user">esbtest2dada@gmail.com</value>
+  <value name="pass">project.servicetest.smtp.connections.test.pass</value>
+  <value name="token"></value>
+  <value name="transportLayerSecurity">implicit</value>
+  <value name="truststoreAlias"></value>
+  <value name="packageName">ServiceTestProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Lia.Dsouza1@ibm.com</value>
+    <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
+    <value name="createdDate">2026-12-23T06:09:26.530051236Z</value>
+    <value name="lastModifiedDate">2026-12-23T06:09:26.530051236Z</value>
+  </record>
+</Values>
