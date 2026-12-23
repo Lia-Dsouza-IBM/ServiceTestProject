@@ -45,9 +45,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">Lia.Dsouza1@ibm.com</value>
-    <value name="createdDate">2026-12-23T06:16:39.793674936Z</value>
-    <value name="lastModifiedDate">2026-12-23T06:16:39.793674936Z</value>
+    <value name="lastModifiedBy">Lia.Dsouza1@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-23T09:49:29.447020976Z</value>
     <value name="displayName">jdbcTest</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
@@ -107,6 +106,7 @@
         <array name="outputMap" type="object" depth="1" javaclass="java.lang.Object">
         </array>
         <Boolean name="accountReferenceResolved">true</Boolean>
+        <value name="nodePathForDebug">0</value>
       </record>
     </record>
     <value name="modifiedBy">Lia.Dsouza1@ibm.com</value>
