@@ -12,6 +12,10 @@ services:
   packages:
   - name: ServiceTestProject
     version: "1.0"
+- serviceName: project.servicetest.http.connections:test
+  packages:
+  - name: ServiceTestProject
+    version: "1.0"
 - serviceName: project.servicetest.integrations:ftpTest
   packages:
   - name: ServiceTestProject
